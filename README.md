@@ -2,7 +2,7 @@
 
 Student: Kenneth Abraham
 
-Programme: Master of Information Technology
+Programme: Master of Information Technology (Cybersecurity), Miva Open University
 
 Session: 2026/2027, first semester
 
